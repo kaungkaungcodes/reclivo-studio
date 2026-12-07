@@ -1,0 +1,14 @@
+# Never commit compiled APK/AAB binaries, signing keys, or secrets
+*.apk
+*.aab
+*.apks
+*.jks
+*.keystore
+*.p12
+*.pem
+keystore.properties
+.env
+.env.*
+local.properties
+.DS_Store
+Thumbs.db

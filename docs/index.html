@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reclivo Studio — AI Video Recap &amp; Burmese Dubbing App</title>
+  <meta name="description" content="Reclivo Studio for Android — AI Video Recap & Smart Burmese Dubbing Studio with GPU hardware rendering." />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <style>
+    :root {
+      --bg: #080b14;
+      --surface: #111626;
+      --surface-2: #181f35;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --cyan: #22d3ee;
+      --emerald: #34d399;
+      --indigo: #6366f1;
+      --gold: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Myanmar", sans-serif;
+      background:
+        radial-gradient(900px 480px at 15% -10%, rgba(99, 102, 241, 0.22), transparent 60%),
+        radial-gradient(700px 420px at 90% 0%, rgba(34, 211, 238, 0.16), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      text-align: center;
+      padding: 28px 20px 36px;
+      background: linear-gradient(180deg, rgba(17, 22, 38, 0.92), rgba(17, 22, 38, 0.65));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      backdrop-filter: blur(12px);
+    }
+    .logo {
+      width: 84px;
+      height: 84px;
+      margin-bottom: 14px;
+      filter: drop-shadow(0 10px 26px rgba(34, 211, 238, 0.22));
+    }
+    .pill-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--cyan);
+    }
+    .pill.green { color: var(--emerald); }
+    .pill.gold { color: var(--gold); }
+    h1 {
+      font-size: clamp(28px, 5vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 600px;
+      margin: 0 auto 24px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 13px 22px;
+      border-radius: 14px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      color: #06101b;
+      box-shadow: 0 8px 24px rgba(34, 211, 238, 0.25);
+    }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .hint {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .section {
+      margin-top: 28px;
+    }
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .card h3 {
+      font-size: 15px;
+      margin-bottom: 6px;
+      color: var(--cyan);
+    }
+    .card p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .step-num {
+      display: inline-block;
+      width: 24px;
+      height: 24px;
+      line-height: 24px;
+      text-align: center;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.18);
+      color: var(--emerald);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .checksums {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 12.5px;
+      color: var(--muted);
+      overflow-x: auto;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--emerald);
+      word-break: break-all;
+    }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <img class="logo" src="logo.svg" alt="Reclivo Studio" />
+      <div class="pill-row">
+        <span class="pill">v1.0.1 Latest</span>
+        <span class="pill green">Android 8.0+</span>
+        <span class="pill gold">GPU Hardware Render</span>
+      </div>
+      <h1>Reclivo Studio</h1>
+      <p class="subtitle">
+        AI Video Recap &amp; Smart Burmese Dubbing Studio — ဖုန်းတစ်လုံးတည်းနဲ့
+        စာတန်းထုတ်၊ မြန်မာအသံထည့်၊ GPU ဖြင့် ဗီဒီယိုအမြန်ထုတ်နိုင်သော Mobile App
+      </p>
+
+      <div class="cta-group">
+        <a class="btn btn-primary" href="https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.1/Reclivo-Studio-v1.0.1-arm64.apk">
+          ⬇ Download APK (ARM64 · 70 MB)
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.1/Reclivo-Studio-v1.0.1-armv7.apk">
+          32-bit Phones (ARMv7 · 61 MB)
+        </a>
+      </div>
+      <p class="hint">
+        ဖုန်းအများစုအတွက် ARM64 (64-bit) ကို ရွေးပါ •
+        <a href="https://github.com/kaungkaungcodes/reclivo-studio/releases" style="color: var(--cyan);">All Releases</a>
+      </p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">✨ Features (အဓိက လုပ်ဆောင်ချက်များ)</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>⚡ Smart Sync &amp; Dubbing</h3>
+          <p>စကားပြောချိန်နှင့် မြန်မာအသံကို အလိုအလျောက်ချိန်ကိုက်ပြီး သဘာဝကျကျ Dubbing / Recap ထုတ်ပေးသည်။</p>
+        </div>
+        <div class="card">
+          <h3>🎮 Single-Pass GPU Render</h3>
+          <p>Zero-Copy GPU Pipeline ဖြင့် 720p / 1080p ဗီဒီယိုများကို ဖုန်းပေါ်တွင် အမြန်ဆုံး Render ထုတ်နိုင်သည်။</p>
+        </div>
+        <div class="card">
+          <h3>🎨 Visual Editor + Cover Lock</h3>
+          <p>Watermark, Logo, Marquee, Captions, Blur Box, Canvas များကို Preview ကြည့်ပြီး စိတ်ကြိုက်ပြင်နိုင်သည်။</p>
+        </div>
+        <div class="card">
+          <h3>🤖 1-Tap AI &amp; Batch Queue</h3>
+          <p>API Key မလိုဘဲ Credits ဖြင့် ဘာသာပြန်ခြင်း၊ Free Copy-Paste AI နှင့် Part ခွဲ Auto Queue ထုတ်ခြင်း ပါဝင်သည်။</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">📲 Install Guide (၃ ဆင့်တည်းဖြင့် ထည့်သွင်းနည်း)</h2>
+      <div class="steps">
+        <div class="card">
+          <span class="step-num">1</span>
+          <h3>Download APK</h3>
+          <p>အပေါ်မှ ARM64 APK ဖိုင်ကို Download ဆွဲပါ။</p>
+        </div>
+        <div class="card">
+          <span class="step-num">2</span>
+          <h3>Allow &amp; Install</h3>
+          <p>"Unknown Sources" ခွင့်ပြုချက် Allow နှိပ်ပြီး Install လုပ်ပါ။</p>
+        </div>
+        <div class="card">
+          <span class="step-num">3</span>
+          <h3>Start Creating</h3>
+          <p>App ဖွင့်ပြီး Welcome Credits ဖြင့် ချက်ချင်း စမ်းသပ်အသုံးပြုပါ။</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">🔐 SHA-256 Verification (`v1.0.1`)</h2>
+      <div class="checksums">
+        <div><strong>Reclivo-Studio-v1.0.1-arm64.apk</strong><br/><code>619ecd0479c3f0a9617f890fb204f7ab12b08747bfee02d868dc79c43efa2a94</code></div>
+        <div style="margin-top:10px;"><strong>Reclivo-Studio-v1.0.1-armv7.apk</strong><br/><code>50a1c5437580a1ee6397687086d9c1ffbdc4ef2150c776318f259fb908ef28ff</code></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        © 2026 Reclivo Studio ·
+        <a href="https://github.com/kaungkaungcodes/reclivo-studio">GitHub Repo</a> ·
+        <a href="https://github.com/kaungkaungcodes/reclivo-studio/releases">Releases</a> ·
+        <a href="https://github.com/kaungkaungcodes/reclivo-studio/issues">Support / Issues</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
