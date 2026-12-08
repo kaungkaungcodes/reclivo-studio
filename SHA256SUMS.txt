@@ -1,2 +1,2 @@
-619ecd0479c3f0a9617f890fb204f7ab12b08747bfee02d868dc79c43efa2a94  Reclivo-Studio-v1.0.1-arm64.apk
-50a1c5437580a1ee6397687086d9c1ffbdc4ef2150c776318f259fb908ef28ff  Reclivo-Studio-v1.0.1-armv7.apk
+1c1362aef08680d6cc4ae142bce3033ddf6e509efcce7fe00a2b4d76635dd10c  Reclivo-Studio-v1.0.2-arm64.apk
+7398dc591a8726476a6cf8d8ecae1d162184e9386eebbbf6e19f798259d757bb  Reclivo-Studio-v1.0.2-armv7.apk
