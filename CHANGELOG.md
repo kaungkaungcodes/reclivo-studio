@@ -4,6 +4,13 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.0.5 — Auto Batch Translation, Live Credit Balance & Low-RAM Stability
+- **Auto Batch Translation (`TRANSLATE_REMAINING`) & Inline Engine Switcher**: Added one-tap Auto Queue translation for all remaining parts with an inline Credits / Own API Key switcher directly inside the Auto sheet and quick dock.
+- **Real-Time Live Credit Balance**: Credit pill updates immediately after each translated batch during active translation via server balance headers.
+- **Low-RAM / 32-bit Stability Fix (`pthread_create` OOM)**: Capped Rust Tokio runtime blocking threads & stack size, bounded concurrent thumbnail `MediaMetadataRetriever` workers, staggered cold-start background initialization, capped SenseVoice ONNX threads on <=4GB/32-bit devices, and released ONNX memory before GPU video rendering in Full Auto mode.
+
+---
+
 ## v1.0.4 — Stable Credit Translation & Smooth STT Progress
 - **Reliable AI Credit Translation & Auto-Recovery**: Bounded completion tokens, adaptive retry temperature, automatic sub-batch splitting fallback on difficult batches, instant fail-fast on insufficient credits (`HTTP 402`), and a live 2-second progress heartbeat so translation progress and elapsed timers never freeze.
 - **Smooth, Jitter-Free STT Progress Bar**: Added monotonic SenseVoice progress tracking to prevent producer/worker thread oscillation, aligned subtitle and progress bar percentages, and added smooth bar fill animation.
