@@ -4,6 +4,14 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.0.3 — TTS Punctuation, Full-Screen Player, Overlay & Duration Polish
+- **Natural Burmese TTS Punctuation**: Added clear Burmese sentence-ending (`။`) and clause-pause (`၊`) punctuation rules in Free Copy-Paste AI and Auto API translation prompts for smoother, natural TTS pacing.
+- **Render Banner & True Full-Screen Player**: Moved the live rendering notice banner below ExoPlayer so the preview aspect ratio stays intact, and upgraded the full-screen video player to true edge-to-edge immersive mode with auto-hiding controls and orientation toggle.
+- **Logo Aspect Ratio Lock & Ticker Positioning**: Preserved original aspect ratio for Logo / Image overlays on import, corner drag resizing, and single-pass GPU export, plus added Up / Down vertical position controls for the scrolling news ticker.
+- **Hour-Aware Source Durations**: Updated duration badges across the Home Project List, Workspace source card, and Editor seekbar to show `H:MM:SS` (e.g. `1:30:15` instead of `90:15`) for videos 1 hour and longer.
+
+---
+
 ## v1.0.2 — Watermark, Editor & Project List Polish
 - **Upgraded Watermark Tool**: Separated the Watermark text input (strict 1-line, full-width) and Color swatch selector onto dedicated rows, and added an unpredictable full-canvas random placement mode (`ကျပန်း (နေရာစုံ)`) with variable hop intervals (`4.5s–10.9s`) and anti-clustering 2D placement.
 - **Clarity-First Render UX (No Cover Lock)**: Replaced the full-screen Editor Cover Lock during export with a persistent slim top notice banner and a one-time Save confirmation dialog per render session clarifying that new edits apply to the next render / upcoming parts.

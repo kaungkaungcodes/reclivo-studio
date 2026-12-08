@@ -8,7 +8,7 @@
 
   <p>
     <a href="https://github.com/kaungkaungcodes/reclivo-studio/releases/latest">
-      <img src="https://img.shields.io/badge/Download-v1.0.2%20APK-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v1.0.2 APK" />
+      <img src="https://img.shields.io/badge/Download-v1.0.3%20APK-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v1.0.3 APK" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-34D399?style=for-the-badge" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/Render-GPU%20Hardware-6366F1?style=for-the-badge" alt="GPU Hardware Render" />
@@ -19,12 +19,12 @@
 
 ---
 
-## 📥 Download APK (Latest: `v1.0.2`)
+## 📥 Download APK (Latest: `v1.0.3`)
 
 | Architecture | Size | Best For | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **ARM64 (64-bit)** ⭐ | `70 MB` | 2018+ ဖုန်းအများစု (Recommended) | [**Download `Reclivo-Studio-v1.0.2-arm64.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.2/Reclivo-Studio-v1.0.2-arm64.apk) |
-| **ARMv7 (32-bit)** | `61 MB` | ဖုန်းအဟောင်း / 32-bit Android များ | [**Download `Reclivo-Studio-v1.0.2-armv7.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.2/Reclivo-Studio-v1.0.2-armv7.apk) |
+| **ARM64 (64-bit)** ⭐ | `70 MB` | 2018+ ဖုန်းအများစု (Recommended) | [**Download `Reclivo-Studio-v1.0.3-arm64.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.3/Reclivo-Studio-v1.0.3-arm64.apk) |
+| **ARMv7 (32-bit)** | `61 MB` | ဖုန်းအဟောင်း / 32-bit Android များ | [**Download `Reclivo-Studio-v1.0.3-armv7.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.3/Reclivo-Studio-v1.0.3-armv7.apk) |
 
 🌐 **Mobile-friendly Download Page:** <https://kaungkaungcodes.github.io/reclivo-studio/>
 
@@ -65,14 +65,14 @@
 
 ---
 
-## 🔐 SHA-256 Checksum Verification (`v1.0.2`)
+## 🔐 SHA-256 Checksum Verification (`v1.0.3`)
 
 Download ဆွဲထားသော APK ဖိုင် မှန်ကန်ကြောင်း စစ်ဆေးလိုပါက:
 
 | File | SHA-256 |
 | :--- | :--- |
-| `Reclivo-Studio-v1.0.2-arm64.apk` | `c978af6afee745b3c29c40add78bfba4eb161729a7c8b32fb2aa8e3cc787abed` |
-| `Reclivo-Studio-v1.0.2-armv7.apk` | `a7318b3097a04769c428d4daea96bd5ba3ec4edb28f5dfba1c6da1588b059772` |
+| `Reclivo-Studio-v1.0.3-arm64.apk` | `9c60bc8db571c04be2158ba9469dec2be9497107ed090d13e4eefb59b0629dbe` |
+| `Reclivo-Studio-v1.0.3-armv7.apk` | `8e8b9ec2ca2394271f1c98b2810103ea7f291aae86e4959cb7f0c814f8f13490` |
 
 ---
 
