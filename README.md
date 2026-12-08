@@ -8,7 +8,7 @@
 
   <p>
     <a href="https://github.com/kaungkaungcodes/reclivo-studio/releases/latest">
-      <img src="https://img.shields.io/badge/Download-v1.0.3%20APK-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v1.0.3 APK" />
+      <img src="https://img.shields.io/badge/Download-v1.0.4%20APK-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v1.0.4 APK" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-34D399?style=for-the-badge" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/Render-GPU%20Hardware-6366F1?style=for-the-badge" alt="GPU Hardware Render" />
@@ -19,14 +19,26 @@
 
 ---
 
-## 📥 Download APK (Latest: `v1.0.3`)
+## 📥 Download APK (Latest: `v1.0.4`)
 
 | Architecture | Size | Best For | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **ARM64 (64-bit)** ⭐ | `70 MB` | 2018+ ဖုန်းအများစု (Recommended) | [**Download `Reclivo-Studio-v1.0.3-arm64.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.3/Reclivo-Studio-v1.0.3-arm64.apk) |
-| **ARMv7 (32-bit)** | `61 MB` | ဖုန်းအဟောင်း / 32-bit Android များ | [**Download `Reclivo-Studio-v1.0.3-armv7.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.3/Reclivo-Studio-v1.0.3-armv7.apk) |
+| **ARM64 (64-bit)** ⭐ | `70 MB` | 2018+ ဖုန်းအများစု (Recommended) | [**Download `Reclivo-Studio-v1.0.4-arm64.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.4/Reclivo-Studio-v1.0.4-arm64.apk) |
+| **ARMv7 (32-bit)** | `61 MB` | ဖုန်းအဟောင်း / 32-bit Android များ | [**Download `Reclivo-Studio-v1.0.4-armv7.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.0.4/Reclivo-Studio-v1.0.4-armv7.apk) |
 
 🌐 **Mobile-friendly Download Page:** <https://kaungkaungcodes.github.io/reclivo-studio/>
+
+---
+
+## 💻 Desktop Studio (Windows · macOS · Linux)
+
+Desktop installers bundle static LGPL `ffmpeg` / `ffprobe`, `yt-dlp`, and Myanmar typography support (`Padauk` + 7 display fonts) with automatic GPU hardware encoder probing (`NVENC`, `VAAPI`, `QuickSync`, `AMF`, `VideoToolbox`).
+
+| Platform | Package Formats | Install Notes | Download |
+| :--- | :--- | :--- | :--- |
+| **Windows (x64)** | `.exe` Setup Installer / Portable `.zip` | SmartScreen ပေါ်ပါက *More info → Run anyway* | [Desktop Releases](https://github.com/kaungkaungcodes/reclivo-studio/releases) |
+| **macOS** | `.dmg` Disk Image | Gatekeeper အတွက် *Right-click → Open* (သို့) `xattr -cr "Reclivo Studio.app"` | [Desktop Releases](https://github.com/kaungkaungcodes/reclivo-studio/releases) |
+| **Linux (x86_64)** | `.AppImage` / `.tar.gz` | `chmod +x Reclivo-Studio-*.AppImage` | [Desktop Releases](https://github.com/kaungkaungcodes/reclivo-studio/releases) |
 
 ---
 
@@ -65,14 +77,14 @@
 
 ---
 
-## 🔐 SHA-256 Checksum Verification (`v1.0.3`)
+## 🔐 SHA-256 Checksum Verification (`v1.0.4`)
 
 Download ဆွဲထားသော APK ဖိုင် မှန်ကန်ကြောင်း စစ်ဆေးလိုပါက:
 
 | File | SHA-256 |
 | :--- | :--- |
-| `Reclivo-Studio-v1.0.3-arm64.apk` | `9c60bc8db571c04be2158ba9469dec2be9497107ed090d13e4eefb59b0629dbe` |
-| `Reclivo-Studio-v1.0.3-armv7.apk` | `8e8b9ec2ca2394271f1c98b2810103ea7f291aae86e4959cb7f0c814f8f13490` |
+| `Reclivo-Studio-v1.0.4-arm64.apk` | `35fd91e63bf57248707d73bab1a3fa27fbd9786e567bb8ae29174d33de34c2a7` |
+| `Reclivo-Studio-v1.0.4-armv7.apk` | `f30006b1dd27a1f249695ea75052341fe1fc56e645717810ff1b7b79d9a9f29f` |
 
 ---
 

@@ -4,6 +4,12 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.0.4 — Stable Credit Translation & Smooth STT Progress
+- **Reliable AI Credit Translation & Auto-Recovery**: Bounded completion tokens, adaptive retry temperature, automatic sub-batch splitting fallback on difficult batches, instant fail-fast on insufficient credits (`HTTP 402`), and a live 2-second progress heartbeat so translation progress and elapsed timers never freeze.
+- **Smooth, Jitter-Free STT Progress Bar**: Added monotonic SenseVoice progress tracking to prevent producer/worker thread oscillation, aligned subtitle and progress bar percentages, and added smooth bar fill animation.
+
+---
+
 ## v1.0.3 — TTS Punctuation, Full-Screen Player, Overlay & Duration Polish
 - **Natural Burmese TTS Punctuation**: Added clear Burmese sentence-ending (`။`) and clause-pause (`၊`) punctuation rules in Free Copy-Paste AI and Auto API translation prompts for smoother, natural TTS pacing.
 - **Render Banner & True Full-Screen Player**: Moved the live rendering notice banner below ExoPlayer so the preview aspect ratio stays intact, and upgraded the full-screen video player to true edge-to-edge immersive mode with auto-hiding controls and orientation toggle.
