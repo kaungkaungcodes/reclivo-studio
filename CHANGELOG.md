@@ -9,6 +9,7 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 - **Clarity-First Render UX (No Cover Lock)**: Replaced the full-screen Editor Cover Lock during export with a persistent slim top notice banner and a one-time Save confirmation dialog per render session clarifying that new edits apply to the next render / upcoming parts.
 - **Guaranteed Non-Black Still Preview**: Captures the active non-dark frame (or scans interior video timestamps) when ExoPlayer is paused during GPU export instead of showing a black intro frame or blank surface.
 - **Live Free Export Counter & Flexible Quota Sync**: Top-bar pill displays live remaining Free Exports (`Free 3/3`) with period-aware (`lifetime` / `daily` / `weekly` / `monthly`) quota sync.
+- **Account & Billing UI Polish**: Pro plan cards now wrap and display full descriptions without truncation, Pro licenses with under 1 day remaining tick down live in `HH:MM:SS`, and `1 / 2 / 3` step badges are centered cleanly inside their circles.
 - **YouTube Original URL Copy**: Added one-tap link copy button and overflow menu option on YouTube project cards in the Home project list.
 
 ---
