@@ -4,6 +4,17 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.1.0 — Translation Mode, Intro/Outro/Mid-Roll Clips, Multi-Platform & Smart VBR / H.265
+- **Translation Mode (ဘာသာပြန် စာတန်းထိုး)**: Keep original video audio intact while adding AI-translated Burmese captions (plus optional custom BGM), with no TTS voice generation needed.
+- **Intro, Outro & Mid-Roll Clips (`ကလစ်` Tab)**: Add custom Intro, Outro (Part 1 / Last Part or Every Part), and Mid-Roll clips directly between scenes or at preview timestamps, with Fit Mode, Volume, Trim controls, cross-project Saved Clips library, and GPU clip caching.
+- **Multi-Platform Video Downloader**: Paste links directly from YouTube, TikTok, Facebook, Instagram, X/Twitter, Bilibili, Douyin, Vimeo, and more with supported platform badges in the import sheet.
+- **Smart VBR + H.265 (HEVC) / H.264 & Auto-Conform Merge**: Reduce exported MP4 file sizes with H.265 or H.264 and Smart VBR presets, unique project creation datetime filenames, and automatic codec/resolution conforming during Final Merge.
+- **Natural Burmese TTS Pronunciation**: Added Burmese pronunciation lexicon normalization for homographs, Pali/loanwords, and acronyms before Edge TTS synthesis.
+- **In-Place Speech Model Picker**: Choose, download, cancel, and switch offline speech models directly from Home and Project Workspace without leaving your project.
+- **Dedicated Full-Screen Player & Stability**: Replaced the bottom-sheet player with dedicated `FullScreenVideoActivity`, added the app version pill in Home, fixed YouTube probe OOM on large metadata streams, and added export diagnostics & offline export sync.
+
+---
+
 ## v1.0.6 — Any-Part Free Export & Cleaner Home Update Experience
 - **Export Any Part with Free Quota**: Free plan users can now export any Part (`Part 1`, `Part 2`, `Part 3`, and beyond) within their remaining Free Export allowance instead of being limited to Part 1 only.
 - **Compact Update Notification**: Replaced the large Home banner with a compact top-bar Update pill and a "What's New" details popup so your project list stays clean and easy to browse.
