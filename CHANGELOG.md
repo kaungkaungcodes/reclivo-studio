@@ -4,6 +4,13 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.0.6 — Any-Part Free Export & Cleaner Home Update Experience
+- **Export Any Part with Free Quota**: Free plan users can now export any Part (`Part 1`, `Part 2`, `Part 3`, and beyond) within their remaining Free Export allowance instead of being limited to Part 1 only.
+- **Compact Update Notification**: Replaced the large Home banner with a compact top-bar Update pill and a "What's New" details popup so your project list stays clean and easy to browse.
+- **General Improvements**: Stability and overall smoothness improvements across video preparation and exporting.
+
+---
+
 ## v1.0.5 — Auto Batch Translation, Live Credit Balance & Low-RAM Stability
 - **Auto Batch Translation (`TRANSLATE_REMAINING`) & Inline Engine Switcher**: Added one-tap Auto Queue translation for all remaining parts with an inline Credits / Own API Key switcher directly inside the Auto sheet and quick dock.
 - **Real-Time Live Credit Balance**: Credit pill updates immediately after each translated batch during active translation via server balance headers.
