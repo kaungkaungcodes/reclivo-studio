@@ -4,6 +4,15 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.1.1 — GPU Export Decoder Fallback, In-App Auto-Updater & Edge TTS Stability
+- **GPU Export Stall Fix (4-Level Codec Fallback)**: Added progressive software decoder fallback (`PERF_HW` → `SAFE_HW` → `SW_DEC` → `SW_ALL`) so hardware decoder stalls (e.g. `c2.qti.avc.decoder` on long or low-bitrate videos) automatically recover with a software decoder while keeping fast hardware encoding, plus sticky SW decoder reuse across parts, `SurfaceTexture` pending-frame draining, mid-part resync, and safe filtering for `CODEC_CONFIG` / `DECODE_ONLY` / empty EOS buffers.
+- **In-App Auto-Updater & Delta Patching (`RPATCH01`)**: Update future versions directly inside the app with streaming Rust binary delta patches (`update-manifest.json`), SHA-256 verification, and one-tap APK install.
+- **System HTTP Proxy Support for Edge TTS**: Automatically detects Android system HTTP proxy settings and propagates them to Edge TTS for reliable voice synthesis on VPN/proxy networks.
+- **Edge TTS Reliability & Pronunciation**: Fixed concurrent WAV temp-file write races, deduplicated repeated lines during batch TTS synthesis, and refined Burmese pronunciation lexicon rules.
+- **Improved Export Crash Diagnostics**: Records Android OS `ApplicationExitInfo` process exit reasons inside `EXPORT_KILLED` diagnostics.
+
+---
+
 ## v1.1.0 — Translation Mode, Intro/Outro/Mid-Roll Clips, Multi-Platform & Smart VBR / H.265
 - **Translation Mode (ဘာသာပြန် စာတန်းထိုး)**: Keep original video audio intact while adding AI-translated Burmese captions (plus optional custom BGM), with no TTS voice generation needed.
 - **Intro, Outro & Mid-Roll Clips (`ကလစ်` Tab)**: Add custom Intro, Outro (Part 1 / Last Part or Every Part), and Mid-Roll clips directly between scenes or at preview timestamps, with Fit Mode, Volume, Trim controls, cross-project Saved Clips library, and GPU clip caching.
