@@ -85,7 +85,9 @@ Download ဆွဲထားသော APK ဖိုင် မှန်ကန်�
 | :--- | :--- |
 | `Reclivo-Studio-v1.1.2-arm64.apk` | `d02786a6918a9e41e8fe66f3e6a4e7e84da263b5515b5c9a5a9bc9d2991511a8` |
 | `Reclivo-Studio-v1.1.2-armv7.apk` | `c891d2d0c0398f8d54565124845db00170c2d029f0d15128786a2b7ac25d7ba2` |
-| `update-manifest.json` | `5cf7f3e2e58a1f65f1510a6c731787c2f02af614d6d0b44b9675037156162d0d` |
+| `patch-arm64-v8a-v10-to-v11.rpatch` | `2d76f7e0e6cb43d29ad440c823c345c79e94bf252ee4f043207abbf91fff5f9e` |
+| `patch-armeabi-v7a-v10-to-v11.rpatch` | `c94b7f298d1022c436802e5d377fb3f4179c1b75d5f923fd34078c1505c03a65` |
+| `update-manifest.json` | `ac7de1e75cf46be52fe2e613e70b231b37b9e24dc648c99afe9f7fea9a30162a` |
 
 ---
 
