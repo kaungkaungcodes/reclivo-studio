@@ -4,6 +4,14 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.1.2 — GPU EOF Flush-Loop Fix, Truncated Download Guard, Source Repair & Admin Notices
+- **GPU Export EOF & Stall Hardening**: Added `HOLD_EOF` handling to stop repeated decoder flush/re-decode loops when a video track ends before audio/chapter duration, fixed EOF fallback black-screen frames, and added AAC EOS stall recovery plus OS-freeze false-stall guards.
+- **Truncated Download Guard & In-Place Source Repair**: Enabled strict fragment checking (`--abort-on-unavailable-fragments`) and post-download video/audio duration verification so interrupted downloads never produce silently truncated MP4s. Existing projects with a truncated video track automatically show a repair card to re-download or replace the MP4 without losing translations, chapters, or rendered parts.
+- **Auto-Open Update Dialog & Clickable Admin Notices**: New version updates automatically present the in-app update dialog on launch, and a compact admin announcement banner with clickable links appears on Home and Project Workspace (`အပိုင်းများ`).
+- **STT & Subtitle Cleanup**: Prevented subtitle hint bleed across adjacent cues, deduplicated Whisper overlap repeats, and cleared stale scenes on transcript replace.
+
+---
+
 ## v1.1.1 — GPU Export Decoder Fallback, In-App Auto-Updater & Edge TTS Stability
 - **GPU Export Stall Fix (4-Level Codec Fallback)**: Added progressive software decoder fallback (`PERF_HW` → `SAFE_HW` → `SW_DEC` → `SW_ALL`) so hardware decoder stalls (e.g. `c2.qti.avc.decoder` on long or low-bitrate videos) automatically recover with a software decoder while keeping fast hardware encoding, plus sticky SW decoder reuse across parts, `SurfaceTexture` pending-frame draining, mid-part resync, and safe filtering for `CODEC_CONFIG` / `DECODE_ONLY` / empty EOS buffers.
 - **In-App Auto-Updater & Delta Patching (`RPATCH01`)**: Update future versions directly inside the app with streaming Rust binary delta patches (`update-manifest.json`), SHA-256 verification, and one-tap APK install.
