@@ -4,6 +4,13 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.1.3 — Edge TTS Mobile/VPN Reset Resilience & OPPO/ColorOS Thermal Fix
+- **Edge TTS WebSocket Reset Hardening (`os error 104`)**: Upgraded the shared Edge TTS worker pool for mobile data and VPN networks with disabled stale idle socket reuse, 15s TCP keepalive, bounded persistent WebSocket lifetime (10 turns / 40s max age), reduced batch concurrency (`3` with staggered startup), shared cross-worker reset cooldown, sticky working route memory (direct vs system proxy), and an 8-attempt (~39.5s) jittered retry schedule with instant pause/cancel support.
+- **OPPO / ColorOS False-Positive Thermal Pause Fix**: Cross-checked Android `PowerManager.currentThermalStatus` against real battery temperature (`BatteryManager.EXTRA_TEMPERATURE`) so devices with noisy thermal sensors no longer falsely pause exports when the phone is cool, while keeping genuine overheat protection active with live 3-second temperature re-polling.
+- **Clearer Burmese Edge TTS Error Messages**: Mapped Edge TTS WebSocket/TCP reset errors (`os error 104`, `tungstenite`, `broken pipe`) to friendly Burmese notices confirming that completed TTS clips are already cached on disk.
+
+---
+
 ## v1.1.2 — GPU EOF Flush-Loop Fix, Truncated Download Guard, Source Repair & Admin Notices
 - **GPU Export EOF & Stall Hardening**: Added `HOLD_EOF` handling to stop repeated decoder flush/re-decode loops when a video track ends before audio/chapter duration, fixed EOF fallback black-screen frames, and added AAC EOS stall recovery plus OS-freeze false-stall guards.
 - **Truncated Download Guard & In-Place Source Repair**: Enabled strict fragment checking (`--abort-on-unavailable-fragments`) and post-download video/audio duration verification so interrupted downloads never produce silently truncated MP4s. Existing projects with a truncated video track automatically show a repair card to re-download or replace the MP4 without losing translations, chapters, or rendered parts.
