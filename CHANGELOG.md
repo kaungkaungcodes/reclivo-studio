@@ -4,6 +4,13 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.1.4 — Direct AI App Picker (IntentResolver Fix), Native Codec Hang Recovery & FGS Hardening
+- **Direct AI App Picker (Fixes `IntentResolver keeps stopping`)**: Added an in-app AI App Picker sheet when tapping "AI ဆီပို့" / "AI App ဆီ ဖိုင်ပို့မည်" that sends the prompt `.txt` file directly to installed AI apps (ChatGPT, Gemini, Claude, DeepSeek, Grok, Perplexity, Copilot, Kimi, Qwen) via explicit component launch—completely bypassing broken Android 14–16 / Xiaomi HyperOS system Share Sheets (`com.android.intentresolver`), with one-tap Copy and `IntentResolver`-safe System Share fallbacks.
+- **Hardware Decoder Native-Hang Auto-Recovery**: Supervised GPU export parts with a native codec hang watchdog that detects permanent vendor HAL deadlocks (such as Qualcomm `c2.qti.avc.decoder` blocking in `native_queueInputBuffer` on Android 16), reaps the wedged codec asynchronously, and automatically jumps straight to `SW_DEC` (`c2.android.avc.decoder`) while relaxing Android 15+ decoder realtime priority and burst input queueing.
+- **Android 15+ Foreground Service Hardening**: Separated network-only AI/YouTube jobs onto `DATA_SYNC` foreground service type on Android 15+ and added safe fallback handling around `startForegroundService`.
+
+---
+
 ## v1.1.3 — Edge TTS Mobile/VPN Reset Resilience & OPPO/ColorOS Thermal Fix
 - **Edge TTS WebSocket Reset Hardening (`os error 104`)**: Upgraded the shared Edge TTS worker pool for mobile data and VPN networks with disabled stale idle socket reuse, 15s TCP keepalive, bounded persistent WebSocket lifetime (10 turns / 40s max age), reduced batch concurrency (`3` with staggered startup), shared cross-worker reset cooldown, sticky working route memory (direct vs system proxy), and an 8-attempt (~39.5s) jittered retry schedule with instant pause/cancel support.
 - **OPPO / ColorOS False-Positive Thermal Pause Fix**: Cross-checked Android `PowerManager.currentThermalStatus` against real battery temperature (`BatteryManager.EXTRA_TEMPERATURE`) so devices with noisy thermal sensors no longer falsely pause exports when the phone is cool, while keeping genuine overheat protection active with live 3-second temperature re-polling.
