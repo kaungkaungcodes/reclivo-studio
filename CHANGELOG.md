@@ -4,6 +4,16 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.1.5 — Text-to-Speech Studio, Caption Safe-Zone Margin, Vintage Film Filter & SRT Export
+- **Dedicated Burmese Text-to-Speech Studio**: Export standalone Burmese voice-over audio files (`.m4a` / `.wav`) directly to `Music/ReclivoStudio/` with paste or `.txt`/`.srt`/`.vtt` import, file-backed Large Script Mode with background foreground-service synthesis, saved voice/speed/pitch/pause preferences, and audio history playback & sharing.
+- **Caption Left/Right Margin Slider & Platform Safe-Zone Preview**: Added an adjustable `4%–28%` horizontal caption margin slider (`6%` default) in the Editor Caption tab plus toggleable **TikTok**, **YouTube Shorts**, and **Instagram Reels** safe-zone preview overlays so portrait captions never get hidden behind right-side platform buttons.
+- **Vintage (Retro Film) Color Grade**: Added the new `Vintage` color grade filter with lifted warm shadows, cinematic tone curve, and film saturation across both live preview and single-pass GPU export.
+- **Original & Model-Transcribed Subtitle Export (`.srt`)**: Save embedded/attached source subtitles directly from the Home project menu or Workspace header, save model-transcribed subtitles per Part (`Part X စာတန်းဖိုင် (.srt) သိမ်းမည်`) with part-relative timestamps, and (**Pro**) merge all transcribed parts into one unified full-video `.srt` right beside the Auto button (`စာတန်းပေါင်းသိမ်း`).
+- **Vertex `AQ.` Gemini API Key Support & Subtitle Boundary Fix**: Added support for `AQ.` Vertex Express Gemini API keys (with automatic API key input sanitization and friendly error messages) and fixed CJK/punctuation cue boundary bleed in subtitle-only mode.
+- **Delta Patch Updates (`RPATCH01`)**: Existing `v1.1.4` and `v1.1.3` users only download **~6.1–6.4 MB** (~90.8% smaller than full APK) via in-app auto-update.
+
+---
+
 ## v1.1.4 — Direct AI App Picker (IntentResolver Fix), Native Codec Hang Recovery & FGS Hardening
 - **Direct AI App Picker (Fixes `IntentResolver keeps stopping`)**: Added an in-app AI App Picker sheet when tapping "AI ဆီပို့" / "AI App ဆီ ဖိုင်ပို့မည်" that sends the prompt `.txt` file directly to installed AI apps (ChatGPT, Gemini, Claude, DeepSeek, Grok, Perplexity, Copilot, Kimi, Qwen) via explicit component launch—completely bypassing broken Android 14–16 / Xiaomi HyperOS system Share Sheets (`com.android.intentresolver`), with one-tap Copy and `IntentResolver`-safe System Share fallbacks.
 - **Hardware Decoder Native-Hang Auto-Recovery**: Supervised GPU export parts with a native codec hang watchdog that detects permanent vendor HAL deadlocks (such as Qualcomm `c2.qti.avc.decoder` blocking in `native_queueInputBuffer` on Android 16), reaps the wedged codec asynchronously, and automatically jumps straight to `SW_DEC` (`c2.android.avc.decoder`) while relaxing Android 15+ decoder realtime priority and burst input queueing.
