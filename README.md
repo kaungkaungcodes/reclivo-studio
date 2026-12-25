@@ -36,7 +36,7 @@ Desktop installers bundle static LGPL `ffmpeg` / `ffprobe`, `yt-dlp`, and Myanma
 
 | Platform | Package Formats | Install Notes | Download |
 | :--- | :--- | :--- | :--- |
-| **Windows (x64)** | `.exe` Setup Installer / Portable `.zip` | SmartScreen ပေါ်ပါက *More info → Run anyway* | [Desktop Releases](https://github.com/kaungkaungcodes/reclivo-studio/releases) |
+| **Windows (x64)** | `.exe` Setup (`v1.1.0` · `139 MB`) / Portable `.zip` (`193 MB`) | SmartScreen ပေါ်ပါက *More info → Run anyway* | [**Download `.exe` Installer**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/desktop-v1.1.0/Reclivo-Studio-v1.1.0-windows-x64-setup.exe) · [Portable `.zip`](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/desktop-v1.1.0/Reclivo-Studio-v1.1.0-windows-x64.zip) |
 | **macOS** | `.dmg` Disk Image (`v1.1.0` · `270 MB`) | Gatekeeper အတွက် *Right-click → Open* (သို့) `xattr -cr "Reclivo Studio.app"` | [**Download `Reclivo-Studio-v1.1.0-macos.dmg`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/desktop-v1.1.0/Reclivo-Studio-v1.1.0-macos.dmg) |
 | **Linux (x86_64)** | `.AppImage` / `.tar.gz` | `chmod +x Reclivo-Studio-*.AppImage` | [Desktop Releases](https://github.com/kaungkaungcodes/reclivo-studio/releases) |
 
