@@ -8,7 +8,7 @@
 
   <p>
     <a href="https://github.com/kaungkaungcodes/reclivo-studio/releases/latest">
-      <img src="https://img.shields.io/badge/Download-v1.1.5%20APK-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v1.1.5 APK" />
+      <img src="https://img.shields.io/badge/Download-v1.1.6%20APK-22D3EE?style=for-the-badge&logo=android&logoColor=white" alt="Download v1.1.6 APK" />
     </a>
     <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-34D399?style=for-the-badge" alt="Android 8.0+" />
     <img src="https://img.shields.io/badge/Render-GPU%20Hardware-6366F1?style=for-the-badge" alt="GPU Hardware Render" />
@@ -19,12 +19,12 @@
 
 ---
 
-## 📥 Download APK (Latest: `v1.1.5`)
+## 📥 Download APK (Latest: `v1.1.6`)
 
 | Architecture | Size | Best For | Direct Download |
 | :--- | :--- | :--- | :--- |
-| **ARM64 (64-bit)** ⭐ | `70 MB` | 2018+ ဖုန်းအများစု (Recommended) | [**Download `Reclivo-Studio-v1.1.5-arm64.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.1.5/Reclivo-Studio-v1.1.5-arm64.apk) |
-| **ARMv7 (32-bit)** | `61 MB` | ဖုန်းအဟောင်း / 32-bit Android များ | [**Download `Reclivo-Studio-v1.1.5-armv7.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.1.5/Reclivo-Studio-v1.1.5-armv7.apk) |
+| **ARM64 (64-bit)** ⭐ | `70 MB` | 2018+ ဖုန်းအများစု (Recommended) | [**Download `Reclivo-Studio-v1.1.6-arm64.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.1.6/Reclivo-Studio-v1.1.6-arm64.apk) |
+| **ARMv7 (32-bit)** | `61 MB` | ဖုန်းအဟောင်း / 32-bit Android များ | [**Download `Reclivo-Studio-v1.1.6-armv7.apk`**](https://github.com/kaungkaungcodes/reclivo-studio/releases/download/v1.1.6/Reclivo-Studio-v1.1.6-armv7.apk) |
 
 🌐 **Mobile-friendly Download Page:** <https://kaungkaungcodes.github.io/reclivo-studio/>
 
@@ -77,19 +77,19 @@ Desktop installers bundle static LGPL `ffmpeg` / `ffprobe`, `yt-dlp`, and Myanma
 
 ---
 
-## 🔐 SHA-256 Checksum Verification (`v1.1.5`)
+## 🔐 SHA-256 Checksum Verification (`v1.1.6`)
 
 Download ဆွဲထားသော APK ဖိုင် မှန်ကန်ကြောင်း စစ်ဆေးလိုပါက:
 
 | File | SHA-256 |
 | :--- | :--- |
-| `Reclivo-Studio-v1.1.5-arm64.apk` | `7de1e73915721935bf676eac8bdeefd3e2b9b3a585d49ad764f72c44f5fedbf0` |
-| `Reclivo-Studio-v1.1.5-armv7.apk` | `638dc0f1a987af7cf3c3fc752e720affe9c98bc88d9aed4bea0858f0621e1728` |
-| `patch-arm64-v8a-v13-to-v14.rpatch` | `46a214ac1ec51e4a05b4aab7f96310b5561d8f3cb069d580781a417abb0957c4` |
-| `patch-armeabi-v7a-v13-to-v14.rpatch` | `f2e000fefc3ad394f1a2f9005f9e7edde6cf347ce4de305278818a06e772c470` |
-| `patch-arm64-v8a-v12-to-v14.rpatch` | `e13e53e4eb2d307411d71dbd39d89b8ae5cbec6d2a7f5b02f5d893276d4e5803` |
-| `patch-armeabi-v7a-v12-to-v14.rpatch` | `7a12b119fb99d1ed20fbe11ee819917983b878ad983816a6126dca61bac59b1a` |
-| `update-manifest.json` | `6820e82815c447c77d37f53428c2ab15b63d83c59bb0a52e6fb98e5403a06df9` |
+| `Reclivo-Studio-v1.1.6-arm64.apk` | `03179350e6ac555bc6050152d943d8f9db19a3761e5c4cd9ecd3e36bfd019114` |
+| `Reclivo-Studio-v1.1.6-armv7.apk` | `f041ec22db361b1cfde2661d7b30d34910600919bc78385dc6225944b5860db5` |
+| `patch-arm64-v8a-v14-to-v15.rpatch` | `ef37491f9ce451b6a36e8f190bd1ee7f3ec844444106425d2dcbd22bd5ae0b9c` |
+| `patch-armeabi-v7a-v14-to-v15.rpatch` | `883e1b21e1e663db149b2c0031c6d39bbbef5d707667b8d2a26bcaaf84357e63` |
+| `patch-arm64-v8a-v13-to-v15.rpatch` | `b56aaa4feb573cbb6499225c8bd6debb0f0d1ceafd6ce9442fbc5b623a2dc098` |
+| `patch-armeabi-v7a-v13-to-v15.rpatch` | `c7ccfa36a38211019f925ded8960e60a8dccbad0ed87361fa2a8c7dd9c44e62a` |
+| `update-manifest.json` | `21c134847bd563526196d087727e817cc781f33fecab2eb96009582ccb508e91` |
 
 ---
 

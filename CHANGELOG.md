@@ -4,6 +4,15 @@ All notable updates to **Reclivo Studio (Android)** are documented here.
 
 ---
 
+## v1.1.6 — Silero VAD Whisper Sync Fix, Remote Prompt Sync & Preview Polish
+- **Silero VAD-Gated Whisper STT (Fixes Early Captions on Silent/BGM Intros)**: Added streaming Silero VAD speech gating and packed-batch timestamp remapping to on-device Whisper so captions no longer appear 10–20 seconds early across silent/thunder/rain/BGM gaps, while also making CPU Whisper transcription significantly faster with minimal RAM usage.
+- **STT Audio PTS Alignment & SenseVoice Speech Bounds**: Anchored initial audio PTS with silence padding during STT decoding (matching Dubbing/Translation audio export on trimmed/CapCut/Douyin MP4s), skipped SenseVoice `<|nospeech|>` detections, and tightened segment start/end bounds to spoken words.
+- **Editor Preview Silent-Gap Caption Fix**: Stopped flashing Scene #1 captions during silent gaps while playing in Editor preview, aligned preview lookups to `speechStartSec..speechEndSec`, and cleared the overlay bitmap cleanly when no caption/overlay is visible.
+- **Remote Prompt Sync & Google AI Studio `AQ.` Routing**: Added automatic remote translation prompt syncing (`RemotePromptSyncManager`) and improved Google AI Studio `AQ.` API key routing with Vertex fallback plus core subtitle reconciliation refinements.
+- **Delta Patch Updates (`RPATCH01`)**: Existing `v1.1.5` and `v1.1.4` users only download **~6.1–6.5 MB** (~90.0–90.7% smaller than full APK) via in-app auto-update.
+
+---
+
 ## v1.1.5 — Text-to-Speech Studio, Caption Safe-Zone Margin, Vintage Film Filter & SRT Export
 - **Dedicated Burmese Text-to-Speech Studio**: Export standalone Burmese voice-over audio files (`.m4a` / `.wav`) directly to `Music/ReclivoStudio/` with paste or `.txt`/`.srt`/`.vtt` import, file-backed Large Script Mode with background foreground-service synthesis, saved voice/speed/pitch/pause preferences, and audio history playback & sharing.
 - **Caption Left/Right Margin Slider & Platform Safe-Zone Preview**: Added an adjustable `4%–28%` horizontal caption margin slider (`6%` default) in the Editor Caption tab plus toggleable **TikTok**, **YouTube Shorts**, and **Instagram Reels** safe-zone preview overlays so portrait captions never get hidden behind right-side platform buttons.
